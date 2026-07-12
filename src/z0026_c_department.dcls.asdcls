@@ -1,0 +1,11 @@
+@EndUserText.label: 'Consulta de departamento (control de acceso)'
+@MappingRole: true
+define role Z0026_C_DEPARTMENT {
+    grant
+        select
+            on
+                Z0026_C_DEPARTMENT
+                    where
+                        inheriting conditions from entity Z0026_R_DEPARTMENT;
+                        
+}

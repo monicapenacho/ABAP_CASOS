@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_Z0026_TRAVEL'
+@MappingRole: true
+define role ZC_Z0026_TRAVEL {
+  grant select on ZC_Z0026_TRAVEL
+  where INHERITING CONDITIONS FROM ENTITY ZR_Z0026_TRAVEL REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,11 @@
+@EndUserText.label: 'Consulta de empleado (control de acceso)'
+@MappingRole: true
+define role Z0026_C_EMPLOYEE {
+    grant
+        select
+            on
+                Z0026_C_EMPLOYEE
+                    where
+                        inheriting conditions from entity Z0026_R_Employee;
+                        
+}
